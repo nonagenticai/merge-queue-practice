@@ -1,3 +1,4 @@
+# Two short checks.
 name: checks
 on:
   pull_request:
