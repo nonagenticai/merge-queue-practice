@@ -1,0 +1,14 @@
+name: checks
+on:
+  pull_request:
+  merge_group:
+permissions: {}
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 45; echo ok
+  checks-fast:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
