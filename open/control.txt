@@ -1,1 +1,1 @@
-open control
+open control, second line
